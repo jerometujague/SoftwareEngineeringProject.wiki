@@ -8,9 +8,9 @@ First stable release: **February 15th**
 * Two basic web views with simple options
   * Customer
   * Manager 
-* JavaScript
+* Basic JavaScript and ReactJS
   * Send and receive basic api requests
-  * Output database data onto page
+  * Output some database data onto page
 * Database design finished
 * Spring 
   * Access to database
