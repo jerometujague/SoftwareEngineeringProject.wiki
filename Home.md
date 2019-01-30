@@ -7,7 +7,7 @@ First stable release
 
 ### Goals:
 * Two web views
-** Customer
-** Manager 
+* * Customer
+* * Manager 
 
 
