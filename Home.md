@@ -6,8 +6,13 @@ First stable release
 **February 15th**
 
 ### Goals:
-* Two web views
-* * Customer
-* * Manager 
+* Two basic web views
+ * Customer
+ * Manager 
+* Database design finished
+* Spring 
+ * Access to database
+ * Basic objects
+ * Data access for api
 
 
