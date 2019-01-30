@@ -8,15 +8,20 @@ Our goal for this release is to create a basic web app that displays a list of b
 
 ### Goals:
 * Two basic web views with simple options
-  * Customer
-  * Manager 
-* Basic JavaScript and ReactJS
-  * Send and receive basic api requests
+  * Customer view
+    * List the branches
+    * Schedule appointment button
+    * Add the new appointment to the database
+  * Manager view
+* Basic JavaScript and ReactJS to control HTML
+  * Send and receive basic API requests
   * Output some database data onto page
 * Database design finished
 * Spring 
   * Access to database
   * Basic objects
-  * Data access for api
+    * Branch
+    * Appointment
+  * Data access for API
 
 
