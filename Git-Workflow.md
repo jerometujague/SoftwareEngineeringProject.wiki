@@ -50,7 +50,7 @@
 
 6. Push your commit to the repository
 
-`git push origin my_feature`
+`git push origin my_branch`
 
 7. Go to GitHub.com and go to your branch
 
