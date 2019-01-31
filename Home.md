@@ -1,5 +1,7 @@
 Welcome to the SoftwareEngineeringProject wiki!
 
+Check out the [Git Workflow](https://github.com/jerometujague/SoftwareEngineeringProject/wiki/Git-Workflow).
+
 # Project Roadmap
 
 First stable release (0.1.0): **February 15th**
