@@ -1,4 +1,4 @@
-### Here is the workflow that we will use:
+### Here is the basic workflow that we will use:
 
 1. Clone the repository
 
@@ -10,10 +10,34 @@
 
 3. Write new code!
 
-4. Commit your changes (All commits should be for a specific issue)
+4. Commit your changes (All commits should be for a specific issue). You can make multiple commits before attempting to merge.
 
 `git commit -m "This is an explanation of my commit"`
 
 5. Go to GitHub.com and go to your branch
 
 6. Create a pull request and request someone to review it
+
+7. Once it is reviewed, select the "Merge and Rebase" button to commit it to master
+
+### If you already have a branch created
+
+1. Checkout your branch
+
+`git checkout my_branch`
+
+2. Pull the latest changes from master
+
+`git pull origin master`
+
+3. Write your code
+
+4. Make your commits
+
+`git commit -m "Commit explanation"`
+
+5. Go to GitHub.com and go to your branch
+
+6. Create a pull request and request someone to review it
+
+7. Once it is reviewed, select the "Merge and Rebase" button to commit it to master
