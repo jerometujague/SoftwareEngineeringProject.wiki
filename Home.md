@@ -1,6 +1,6 @@
 Welcome to the SoftwareEngineeringProject wiki!
 
-Check out the [Git Workflow](https://github.com/jerometujague/SoftwareEngineeringProject/wiki/Git-Workflow).
+Check out the [Git Workflow](https://github.com/jerometujague/SoftwareEngineeringProject/wiki/Git-Workflow) for an example of how we will use Git.
 
 # Project Roadmap
 
@@ -35,7 +35,7 @@ Our goal for this release is to create a basic web app that displays a list of b
 **Front End**
 * Basic page layout (React/HTML) - ?
 * Page functionality (React/JavaScript) - ?
-* Page styling (CSS) - ?
+* Page styling and design (CSS) - ?
 
 **Back End**
 * Spring (Java) - Jon
