@@ -26,6 +26,8 @@
 
 7. Go to GitHub.com and go to your branch
 
+![Switch branches](https://help.github.com/assets/images/help/pull_requests/branch-dropdown.png)
+
 8. Create a pull request and request someone to review it. Make sure to explain why you want to merge and reference the related issue.
 
 9. Once it is reviewed, select the "Merge and Rebase" button to commit it to master
