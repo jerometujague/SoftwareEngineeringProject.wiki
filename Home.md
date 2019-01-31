@@ -24,5 +24,8 @@ Our goal for this release is to create a basic web app that displays a list of b
     * Branch
     * Appointment
   * Data access for API
+    * /api/branches
+    * /api/appointments
+    * /api/managers
 
 
