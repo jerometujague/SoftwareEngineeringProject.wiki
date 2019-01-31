@@ -18,11 +18,15 @@
 
 `git commit -m "This is an explanation of my commit"`
 
-6. Go to GitHub.com and go to your branch
+6. Push your commit to the repository
 
-7. Create a pull request and request someone to review it. Make sure to explain why you want to merge and reference the related issue.
+`git push origin my_feature`
 
-8. Once it is reviewed, select the "Merge and Rebase" button to commit it to master
+7. Go to GitHub.com and go to your branch
+
+8. Create a pull request and request someone to review it. Make sure to explain why you want to merge and reference the related issue.
+
+9. Once it is reviewed, select the "Merge and Rebase" button to commit it to master
 
 ### If you already have a branch
 
@@ -44,8 +48,12 @@
 
 `git commit -m "Commit explanation"`
 
-6. Go to GitHub.com and go to your branch
+6. Push your commit to the repository
 
-7. Create a pull request and request someone to review it. Make sure to explain why you want to merge and reference the related issue.
+`git push origin my_feature`
 
-8. Once it is reviewed, select the "Merge and Rebase" button to commit it to master
+7. Go to GitHub.com and go to your branch
+
+8. Create a pull request and request someone to review it. Make sure to explain why you want to merge and reference the related issue.
+
+9. Once it is reviewed, select the "Merge and Rebase" button to commit it to master
