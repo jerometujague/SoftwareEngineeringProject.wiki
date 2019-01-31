@@ -20,7 +20,7 @@
 
 7. Once it is reviewed, select the "Merge and Rebase" button to commit it to master
 
-### If you already have a branch created
+### If you already have a branch
 
 1. Checkout your branch
 
