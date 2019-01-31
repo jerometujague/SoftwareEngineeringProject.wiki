@@ -10,15 +10,19 @@
 
 3. Write new code!
 
-4. Commit your changes (All commits should be for a specific issue). You can make multiple commits before attempting to merge.
+4. Add all changes to be committed
+
+`git add -A`
+
+5. Commit your changes (All commits should be for a specific issue). You can make multiple commits before attempting to merge.
 
 `git commit -m "This is an explanation of my commit"`
 
-5. Go to GitHub.com and go to your branch
+6. Go to GitHub.com and go to your branch
 
-6. Create a pull request and request someone to review it
+7. Create a pull request and request someone to review it. Make sure to explain why you want to merge and reference the related issue.
 
-7. Once it is reviewed, select the "Merge and Rebase" button to commit it to master
+8. Once it is reviewed, select the "Merge and Rebase" button to commit it to master
 
 ### If you already have a branch
 
@@ -32,12 +36,16 @@
 
 3. Write your code
 
-4. Make your commits
+4. Add all changes to be committed
+
+`git add -A`
+
+5. Make your commits
 
 `git commit -m "Commit explanation"`
 
-5. Go to GitHub.com and go to your branch
+6. Go to GitHub.com and go to your branch
 
-6. Create a pull request and request someone to review it
+7. Create a pull request and request someone to review it. Make sure to explain why you want to merge and reference the related issue.
 
-7. Once it is reviewed, select the "Merge and Rebase" button to commit it to master
+8. Once it is reviewed, select the "Merge and Rebase" button to commit it to master
