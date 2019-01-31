@@ -32,9 +32,9 @@
 
 ![Create pull request](https://www.drupal.org/files/pull_request_test_highlighted.png)
 
-9. Once it is reviewed, select the "Merge and Rebase" button to commit it to master
+9. Once it is reviewed, select the "Rebase and Merge" button to commit it to master
 
-![Merge and rebase](https://help.github.com/assets/images/help/pull_requests/select-rebase-and-merge-from-drop-down-menu.png)
+![Rebase and merge](https://help.github.com/assets/images/help/pull_requests/select-rebase-and-merge-from-drop-down-menu.png)
 
 ### If you already have a branch
 
@@ -52,7 +52,7 @@
 
 `git add -A`
 
-5. Make your commits
+5. Make your commits. Remember, this can be more than one commit.
 
 `git commit -m "Commit explanation"`
 
@@ -64,4 +64,4 @@
 
 8. Create a pull request and request someone to review it. Make sure to explain why you want to merge and reference the related issue.
 
-9. Once it is reviewed, select the "Merge and Rebase" button to commit it to master
+9. Once it is reviewed, select the "Rebase and Merge" button to commit it to master
