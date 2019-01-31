@@ -30,4 +30,14 @@ Our goal for this release is to create a basic web app that displays a list of b
     * /api/appointments
     * /api/managers
 
+### Responsibilities
 
+**Front End**
+* Basic page layout (React/HTML) - ?
+* Page functionality (React/JavaScript) - ?
+* Page styling (CSS) - ?
+
+**Back End**
+* Spring (Java) - Jon
+* Database scheme (SQL) - Jerome
+* Testing (Java) - ?
