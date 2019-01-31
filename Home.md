@@ -4,7 +4,7 @@ Welcome to the SoftwareEngineeringProject wiki!
 
 First stable release (0.1.0): **February 15th**
 
-Our goal for this release is to create a basic web app that displays a list of bank branches from the database, and that also gives the user a button to schedule an appointment.
+Our goal for this release is to create a basic web app that displays a list of bank branches from the database, and that also gives the user a button to schedule an appointment. It should also have a manager view that shows a list of the appointments. 
 
 ### Goals:
 * Two basic web views with simple options
