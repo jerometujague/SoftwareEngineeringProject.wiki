@@ -2,7 +2,10 @@
 
 1. Clone the repository
 
-`git clone https://github.com/jerometujague/SoftwareEngineeringProject.git`
+`git clone https://github.com/jerometujague/SoftwareEngineeringProject.git
+
+cd SoftwareEngineeringProject
+`
 
 2. Create your own feature branch (Name it either your name or the feature name)
 
