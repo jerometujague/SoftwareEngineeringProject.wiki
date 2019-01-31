@@ -30,7 +30,11 @@
 
 8. Create a pull request and request someone to review it. Make sure to explain why you want to merge and reference the related issue.
 
+![Create pull request](https://www.drupal.org/files/pull_request_test_highlighted.png)
+
 9. Once it is reviewed, select the "Merge and Rebase" button to commit it to master
+
+![Merge and rebase](https://help.github.com/assets/images/help/pull_requests/select-rebase-and-merge-from-drop-down-menu.png)
 
 ### If you already have a branch
 
