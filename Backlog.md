@@ -8,10 +8,12 @@
 * Don't allow multiple appointments at the same time at the same branch
 * Let the user choose between different branches
 * Send email to the correct manager when appointment is scheduled
+* Send email to the user when the appointment is scheduled
 * Organize appointments by branch on manager view 
 * Let managers maintain the locations and hours
 * Let managers maintain the services they offer
 * Add search filtering for appointments by managers
+* Attach a calendar invitation to the user email
 * Add map API to show branches
 
 ### Other things to do
