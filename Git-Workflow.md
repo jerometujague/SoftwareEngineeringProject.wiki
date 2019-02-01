@@ -32,6 +32,10 @@
 
 ![Create pull request](https://www.drupal.org/files/pull_request_test_highlighted.png)
 
+Here you write the information about the request. You can also assign a reviewer.
+
+![Pull request](https://help.github.com/assets/images/help/pull_requests/pull-request-review-page.png)
+
 9. Once it is reviewed, select the "Rebase and Merge" button to commit it to master
 
 ![Rebase and merge](https://help.github.com/assets/images/help/pull_requests/select-rebase-and-merge-from-drop-down-menu.png)
