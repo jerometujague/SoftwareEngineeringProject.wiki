@@ -28,7 +28,7 @@
 
 ![Switch branches](https://help.github.com/assets/images/help/pull_requests/branch-dropdown.png)
 
-8. Create a pull request and request someone to review it. Make sure to explain why you want to merge and reference the related issue.
+8. Create a pull request and request someone to review it. Make sure to explain why you want to merge and reference the related issue. To reference a related issue, you use the # + plus the issue number. (ex: Fixes issue #54)
 
 ![Create pull request](https://www.drupal.org/files/pull_request_test_highlighted.png)
 
