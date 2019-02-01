@@ -65,3 +65,9 @@
 8. Create a pull request and request someone to review it. Make sure to explain why you want to merge and reference the related issue.
 
 9. Once it is reviewed, select the "Rebase and Merge" button to commit it to master
+
+### Other commands
+
+To check the status of your files (They should be all green before you commit)
+
+`git status`
