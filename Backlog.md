@@ -15,6 +15,7 @@
 * Add search filtering for appointments by managers
 * Attach a calendar invitation to the user email
 * Add map API to show branches
+* Make the UI mobile friendly with CSS
 
 ### Other things to do
 * User acceptance testing
