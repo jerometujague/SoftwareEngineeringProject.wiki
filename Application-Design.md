@@ -5,11 +5,13 @@ Here is a general layout of the application.
 ### Controllers
 **AppointmentController**
 
-```// Return the list of appointments to /api/appointments
+```
+// Return the list of appointments to /api/appointments
 getAppointments();
 
 // This will also deal with scheduling appointments when a POST request is made to /api/appointments/add
-scheduleAppointment(Appointment appointment);```
+scheduleAppointment(Appointment appointment);
+```
 
 **BranchController**
 
