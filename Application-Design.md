@@ -15,26 +15,34 @@ scheduleAppointment(Appointment appointment);
 
 **BranchController**
 
+```
 // Return the list of branches to /api/branches
 getBranches();
+```
 
 **AppointmentSlotController**
 
+```
 // Logic to calculate appointment slots mapped to /api/appointmentSlots/{branchId}
 getAppointmentSlots();
+```
 
 **ManagerController**
 
+```
 // Return the list of branches to /api/managers
 getManagers();
+```
 
 **UnavailableController**
 
+```
 // Return the list of unavailable times to /api/unavailables
 getUnavailable();
 
 // Add a new unavailable time to the database when POST request made to /api/unavailables/add
 addUnavaiable(Unavailable unavailable);
+```
 
 ### Data Access Objects
 **AppointmentDAO**
