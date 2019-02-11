@@ -1,12 +1,13 @@
 ### These are new features that we want to implement in the future
-* Automatically start MySQL database on run for development
 * Gather information about the user (name, phone #, email)
-* Have multiple category types of help that the user can select
+  * Insert into customer database and associate with appointment
+* Have multiple category types of help that the user can select (/api/services)
+* Let the user choose between different branches (/api/branches)
 * Have managers that are experts in one or more categories
 * Match user with manager based on category
 * Let the user schedule appointment for a certain day and time
-* Don't allow multiple appointments at the same time at the same branch
-* Let the user choose between different branches
+  * Ask server for a list of valid appointments in the next two weeks (/api/appointmentSlots)
+  * Backend logic for getting valid appointment slots
 * Send email to the correct manager when appointment is scheduled
 * Send email to the user when the appointment is scheduled
 * Organize appointments by branch on manager view 
