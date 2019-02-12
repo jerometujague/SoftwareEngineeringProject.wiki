@@ -31,8 +31,8 @@ getBranches(int serviceId);
 **AppointmentSlotController**
 
 ```
-// Logic to calculate appointment slots mapped to /api/appointmentSlots/{branchId}
-getAppointmentSlots();
+// Logic to calculate appointment slots mapped to /api/appointmentSlots/{branchId}/{serviceId}
+getAppointmentSlots(int branchId, int serviceId);
 ```
 
 **ManagerController**
