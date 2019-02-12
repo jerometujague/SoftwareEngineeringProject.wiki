@@ -2,6 +2,10 @@ Here is a general layout of the application.
 
 ## Backend:
 
+The Controllers will have the @RestRepository annotation, and will have the @RequestMapping("api/") url mapping for the API access. The Controllers will have all of the application logic that will be called whenever the front end makes a request. They will make calls to the Data Access Objects (DAO), which access the database. The DAOs use the Mappers to map the data to the Models. 
+
+Javascript HTTP request --> Controller class --> Data Access Object --> 
+
 ### Controllers
 **AppointmentController**
 
@@ -11,6 +15,8 @@ getAppointments();
 
 // This will also deal with scheduling appointments when a POST request is made to /api/appointments/add
 scheduleAppointment(Appointment appointment);
+    // Needs to match user to an employee and send emails
+
 ```
 
 **BranchController**
@@ -59,6 +65,8 @@ addUnavaiable(Unavailable unavailable);
 
 ### Models
 **Appointment**
+
+**Unavailable**
 
 **AppointmentSlot**
 
