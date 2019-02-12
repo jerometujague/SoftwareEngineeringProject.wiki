@@ -6,6 +6,8 @@ The Controllers will have the @RestRepository annotation, and will have the @Req
 
 Javascript HTTP GET request --> Controller --> Data Access Object --> Mapper --> Model
 
+***
+
 ### Controllers
 **AppointmentController**
 
@@ -59,6 +61,8 @@ addUnavailable(Unavailable unavailable);
 getServices();
 ```
 
+***
+
 ### Data Access Objects
 **AppointmentDAO**
 
@@ -73,6 +77,8 @@ getServices();
 **SkillDAO**
 
 **CalendarDAO**
+
+***
 
 ### Models
 **Appointment**
