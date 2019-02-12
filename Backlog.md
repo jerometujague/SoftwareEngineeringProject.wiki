@@ -8,7 +8,6 @@
   * Backend logic for getting valid appointment slots
 * Send email to the user when the appointment is scheduled
 * Add database testing
-
 * Have managers that are experts in one or more categories
 * Match user with manager based on category
 * Send email to the correct manager when appointment is scheduled
