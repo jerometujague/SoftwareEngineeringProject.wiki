@@ -23,6 +23,9 @@ scheduleAppointment(Appointment appointment);
 ```
 // Return the list of branches to /api/branches
 getBranches();
+
+// Return the list of branches that offer a specific service to /api/branches/{serviceId}
+getBranches(int serviceId);
 ```
 
 **AppointmentSlotController**
@@ -46,7 +49,14 @@ getManagers();
 getUnavailable();
 
 // Add a new unavailable time to the database when POST request made to /api/unavailables/add
-addUnavaiable(Unavailable unavailable);
+addUnavailable(Unavailable unavailable);
+```
+
+**ServiceController**
+
+```
+// Return the list of offered services to /api/services
+getServices();
 ```
 
 ### Data Access Objects
@@ -61,6 +71,8 @@ addUnavaiable(Unavailable unavailable);
 **CustomerDAO**
 
 **SkillDAO**
+
+**CalendarDAO**
 
 ### Models
 **Appointment**
@@ -78,3 +90,13 @@ addUnavaiable(Unavailable unavailable);
 **Customer**
 
 **Skill**
+
+**Calendar**
+
+## Frontend:
+
+The user will schedule an appointment in this order:
+1. Choose service
+2. Choose branch (Service must be offered)
+3. Choose appointment time (Manager must be available to offer that service)
+4. Enter personal details
