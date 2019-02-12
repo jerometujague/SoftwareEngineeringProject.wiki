@@ -33,7 +33,7 @@ getBranches(int serviceId);
 **AppointmentSlotController**
 
 ```
-// Logic to calculate appointment slots mapped to /api/appointmentSlots/{branchId}/{serviceId}
+// Logic to calculate appointment slots mapped to /api/appointment-slots/{branchId}/{serviceId}
 getAppointmentSlots(int branchId, int serviceId);
 ```
 
