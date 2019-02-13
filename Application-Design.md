@@ -80,6 +80,7 @@ getServices();
 
 **UnavailableDAO**
 
+**BranchHoursDAO**
 ***
 
 ### Models
@@ -100,6 +101,8 @@ getServices();
 **Skill**
 
 **Calendar**
+
+**BranchHours**
 
 ## Frontend:
 
