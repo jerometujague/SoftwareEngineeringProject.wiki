@@ -8,6 +8,7 @@
   * Backend logic for getting valid appointment slots
 * Send email to the user when the appointment is scheduled
 * Add database testing
+* Integrate Webpack for modular design
 ***
 
 * Have managers that are experts in one or more categories (skills)
