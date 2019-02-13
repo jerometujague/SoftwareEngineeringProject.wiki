@@ -40,7 +40,7 @@ getAppointmentSlots(int branchId, int serviceId);
 **ManagerController**
 
 ```
-// Return the list of branches to /api/managers
+// Return the list of managers to /api/managers
 getManagers();
 ```
 
