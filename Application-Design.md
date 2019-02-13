@@ -78,6 +78,8 @@ getServices();
 
 **CalendarDAO**
 
+**UnavailableDAO**
+
 ***
 
 ### Models
