@@ -61,6 +61,13 @@ addUnavailable(Unavailable unavailable);
 getServices();
 ```
 
+**CustomerController**
+
+```
+// Add a customer to the database
+addCustomer(Customer customer);
+```
+
 ***
 
 ### Data Access Objects
