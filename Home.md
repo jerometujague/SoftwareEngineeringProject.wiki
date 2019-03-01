@@ -7,5 +7,12 @@ Check out the [Git Workflow](https://github.com/jerometujague/SoftwareEngineerin
 0.2.0 **March 15th**
 
 ### Goals:
-* Work on styling
+* Work on styling for customer view
+* Email improvements
+  * Date and time improvements
+  * Calendar invite
+  * Email display name
+* Appointments
+  * Assign a manager
+  * Send email to the manager
 * Create the manager view
