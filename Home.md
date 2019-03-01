@@ -4,7 +4,8 @@ Check out the [Git Workflow](https://github.com/jerometujague/SoftwareEngineerin
 
 # Project Roadmap
 
-# Release 0.2.0 **March 15th**
+## Release 0.2.0 
+**March 15th**
 
 ### Goals:
 * Work on styling for customer view
