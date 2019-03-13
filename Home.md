@@ -17,3 +17,17 @@ Sprint end date: **March 15th**
   * Assign a manager
   * Send email to the manager
 * Create the manager view
+* Scheduling an appointment
+  * Allow customer to choose multiple services
+  * Show the appointment details after an appointment is scheduled
+  * Add button to cancel appointment
+
+## Release 0.3.0 
+Sprint end date: **March 29th**
+
+### Goals:
+* Add checkbox for email consent
+* Add a page status indicator
+  * Shows the customer which page they are on
+* Add a date picker for choosing an appointment date
+
