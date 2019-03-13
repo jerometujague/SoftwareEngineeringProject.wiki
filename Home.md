@@ -31,3 +31,8 @@ Sprint end date: **March 29th**
   * Shows the customer which page they are on
 * Add a date picker for choosing an appointment date
 
+## Release 0.4.0 
+Sprint end date: **April 12th**
+
+## Final Release 1.0.0 
+Sprint end date: **April 26th**
