@@ -25,13 +25,13 @@ Sprint end date: **March 15th**
 Sprint end date: **March 29th**
 
 ### Goals:
-* Add checkbox for email consent
-* Add a page status indicator
-  * Shows the customer which page they are on
-* Add a date picker for choosing an appointment date
 * Scheduling an appointment
   * Add button to cancel appointment
   * Allow the customer to enter a custom note
+  * Add checkbox for email consent
+  * Add a date picker for choosing an appointment date
+  * Add a page status indicator
+    * Shows the customer which page they are on
 * Manager view
   * View all of the appointments at a branch
   * View all of the appointments for a manager
