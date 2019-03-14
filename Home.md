@@ -32,6 +32,16 @@ Sprint end date: **March 29th**
 * Scheduling an appointment
   * Add button to cancel appointment
   * Allow the customer to enter a custom note
+* Manager view
+  * View all of the appointments at a branch
+  * View all of the appointments for a manager
+  * Ability to set branch hours
+  * Add branch hours
+  * View a master schedule for a branch
+  * Set manager unavailability
+  * Change manager branches
+  * Add a new manager
+  * Remove a manager 
 
 ## Release 0.4.0 
 Sprint end date: **April 12th**
