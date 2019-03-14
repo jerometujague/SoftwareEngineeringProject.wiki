@@ -20,7 +20,6 @@ Sprint end date: **March 15th**
 * Scheduling an appointment
   * Allow customer to choose multiple services
   * Show the appointment details after an appointment is scheduled
-  * Add button to cancel appointment
 
 ## Release 0.3.0 
 Sprint end date: **March 29th**
@@ -30,6 +29,9 @@ Sprint end date: **March 29th**
 * Add a page status indicator
   * Shows the customer which page they are on
 * Add a date picker for choosing an appointment date
+* Scheduling an appointment
+  * Add button to cancel appointment
+  * Allow the customer to enter a custom note
 
 ## Release 0.4.0 
 Sprint end date: **April 12th**
