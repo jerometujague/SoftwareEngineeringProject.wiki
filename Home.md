@@ -20,6 +20,8 @@ Sprint end date: **March 15th**
 * Scheduling an appointment
   * Allow customer to choose multiple services
   * Show the appointment details after an appointment is scheduled
+  * Add a page status indicator
+    * Shows the customer which page they are on
 
 ## Release 0.3.0 
 Sprint end date: **March 29th**
@@ -30,8 +32,6 @@ Sprint end date: **March 29th**
   * Allow the customer to enter a custom note
   * Add checkbox for email consent
   * Add a date picker for choosing an appointment date
-  * Add a page status indicator
-    * Shows the customer which page they are on
 * Manager view
   * View all of the appointments at a branch
   * View all of the appointments for a manager
