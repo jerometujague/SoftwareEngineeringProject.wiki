@@ -32,6 +32,7 @@ Sprint end date: **March 29th**
   * Allow the customer to enter a custom note
   * Add checkbox for email consent
   * Add a date picker for choosing an appointment date
+  * Add icons
 * Manager view
   * View all of the appointments at a branch
   * View all of the appointments for a manager
