@@ -16,12 +16,6 @@ Sprint end date: **March 15th**
 * Appointments
   * Assign a manager
   * Send email to the manager
-* Create the manager view
-* Scheduling an appointment
-  * Allow customer to choose multiple services
-  * Show the appointment details after an appointment is scheduled
-  * Add a page status indicator
-    * Shows the customer which page they are on
 
 ## Release 0.3.0 
 Sprint end date: **March 29th**
@@ -33,6 +27,11 @@ Sprint end date: **March 29th**
   * Add checkbox for email consent
   * Add a date picker for choosing an appointment date
   * Add icons
+  * Allow customer to choose multiple services
+  * Show the appointment details after an appointment is scheduled
+  * Add a page status indicator
+    * Shows the customer which page they are on
+* Create the manager view
 * Manager view
   * View all of the appointments at a branch
   * View all of the appointments for a manager
