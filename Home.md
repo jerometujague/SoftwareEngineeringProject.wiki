@@ -22,8 +22,11 @@ Sprint end date: **April 12th**
 * Manager view
   * View all of the appointments at a branch
   * View all of the appointments for a manager
-  * Ability to set branch hours
-  * Add branch hours
+  * Appointment filtering
+    * Search box
+    * By customer 
+    * By service
+  * Set and edit branch hours
   * View a master schedule for a branch
   * Set manager unavailability
   * Set branch unavailability
