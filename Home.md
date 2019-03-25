@@ -4,19 +4,6 @@ Check out the [Git Workflow](https://github.com/jerometujague/SoftwareEngineerin
 
 # Project Roadmap
 
-## Release 0.2.0 
-Sprint end date: **March 15th**
-
-### Goals:
-* Work on styling for customer view
-* Email improvements
-  * Date and time improvements
-  * Calendar invite
-  * Email display name
-* Appointments
-  * Assign a manager
-  * Send email to the manager
-
 ## Release 0.3.0 
 Sprint end date: **March 29th**
 
