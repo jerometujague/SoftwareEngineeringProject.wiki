@@ -22,6 +22,7 @@ Sprint end date: **March 29th**
 ## Release 0.4.0 
 Sprint end date: **April 12th**
 
+### Goals:
 * Manager view
   * View all of the appointments at a branch
   * View all of the appointments for a manager
@@ -29,6 +30,7 @@ Sprint end date: **April 12th**
   * Add branch hours
   * View a master schedule for a branch
   * Set manager unavailability
+  * Set branch unavailability
   * Change manager branches
   * Add a new manager
   * Remove a manager 
