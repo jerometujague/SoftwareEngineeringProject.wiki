@@ -21,12 +21,12 @@ Sprint end date: **April 12th**
 
 ### Goals:
 * Manager view
-  * View all of the appointments at a branch
-  * View all of the appointments for a manager
   * Appointment filtering
-    * Search box to filter by a string
+    * Branch
+    * Manager
     * By customer 
     * By service
+    * Custom string (Search box)
   * Set and edit branch hours
   * View a master schedule for a branch
   * Set manager unavailability
