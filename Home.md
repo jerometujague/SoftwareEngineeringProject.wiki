@@ -27,9 +27,11 @@ Sprint end date: **April 12th**
   * View a master schedule for a branch
   * Set manager unavailability
   * Set branch unavailability
-  * Change manager branches
   * Add a new manager
   * Remove a manager 
+  * Edit a manager
+    * Edit branch they work at
+    * Edit name
 
 ## Final Release 1.0.0 
 Sprint end date: **April 26th**
