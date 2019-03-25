@@ -16,9 +16,12 @@ Sprint end date: **March 29th**
   * Add icons
   * Allow customer to choose multiple services
   * Show the appointment details after an appointment is scheduled
-  * Add a page status indicator
-    * Shows the customer which page they are on
+  * Add a page status indicator that shows the customer which page they are on
 * Create the manager view
+
+## Release 0.4.0 
+Sprint end date: **April 12th**
+
 * Manager view
   * View all of the appointments at a branch
   * View all of the appointments for a manager
@@ -29,9 +32,6 @@ Sprint end date: **March 29th**
   * Change manager branches
   * Add a new manager
   * Remove a manager 
-
-## Release 0.4.0 
-Sprint end date: **April 12th**
 
 ## Final Release 1.0.0 
 Sprint end date: **April 26th**
