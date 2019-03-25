@@ -1,7 +1,3 @@
-Welcome to the SoftwareEngineeringProject wiki!
-
-Check out the [Git Workflow](https://github.com/jerometujague/SoftwareEngineeringProject/wiki/Git-Workflow) for an example of how we will use Git.
-
 # Project Roadmap
 
 ## Release 0.3.0 
