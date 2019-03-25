@@ -14,6 +14,7 @@ Sprint end date: **March 29th**
   * Show the appointment details after an appointment is scheduled
   * Add a page status indicator that shows the customer which page they are on
 * Create the manager view
+  * View all appointments
 
 ## Release 0.4.0 
 Sprint end date: **April 12th**
@@ -23,7 +24,7 @@ Sprint end date: **April 12th**
   * View all of the appointments at a branch
   * View all of the appointments for a manager
   * Appointment filtering
-    * Search box
+    * Search box to filter by a string
     * By customer 
     * By service
   * Set and edit branch hours
