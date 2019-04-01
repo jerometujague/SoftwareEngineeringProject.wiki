@@ -7,9 +7,15 @@ Sprint end date: **April 12th**
 * Customer view
   * Add a date picker for appointment time
   * Show appointments times on the same day
+  * Send email when an appointment is cancelled
 * Create the manager view
-  * View all appointments
-* Manager view
+* Manager view pages
+  * Appointments
+  * Mangers
+  * Manager scheduling
+  * Branch scheduling
+  * Branch hours
+* Manager view features
   * Appointment filtering
     * Branch
     * Manager
